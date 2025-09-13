@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POS</title>
+    <style>
+
+        th,h1,h2,tbody,td,tr
+        {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .detalles
+        {
+            font-size: x-large;
+            height: 60vh;
+            max-height: 60vh;
+            overflow-y: auto;
+            border: 1px solid orange;
+
+        }
+
+        #tabla1
+        {
+            max-height: 50%; /*documentar qeu hace esta propiedad*/
+            width: 100%; /*documentar qeu hace esta propiedad*/
+            font-size: larger; /*documentar qeu hace esta propiedad*/
+        }
+
+        #carrito
+        {
+            max-height: 10%; /*documentar qeu hace esta propiedad*/
+            width: 100%; /*documentar qeu hace esta propiedad*/
+            font-size: larger; /*documentar qeu hace esta propiedad*/
+        }
+
+        .logoiz
+        {
+            width: 100%; /*documentar qeu hace esta propiedad*/
+            max-width: 60px; /*documentar qeu hace esta propiedad*/
+            height: auto; /*documentar qeu hace esta propiedad*/
+            margin-right: 20px; /*documentar qeu hace esta propiedad*/
+            position: absolute; /*documentar qeu hace esta propiedad*/
+        }
+
+        .logode
+        {
+            width: 100%; /*documentar qeu hace esta propiedad*/
+            max-width: 60px; /*documentar qeu hace esta propiedad*/
+            height: auto; /*documentar qeu hace esta propiedad*/
+            position: absolute; /*documentar qeu hace esta propiedad*/
+            top: 0;
+            right: 0;
+        }
+
+        .cabecera
+        {
+            text-align: center; /*documentar qeu hace esta propiedad*/
+            align-items: center; /*documentar qeu hace esta propiedad*/
+            display: flex; /*documentar qeu hace esta propiedad*/
+            justify-content: space-around; /*documentar qeu hace esta propiedad*/
+        }
+
+        .titulo
+        {
+            margin: 5px; /*documentar qeu hace esta propiedad*/
+        }
+
+        .subtitulo
+        {
+            margin:0; /*documentar qeu hace esta propiedad*/
+        }
+
+        .codigo
+        {
+            font-size: x-large;
+            width: calc(100% - 8px);
+        }
+
+        .botones
+        {
+            height: 15vh;
+            width: 20dvh;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            cursor: pointer;
+        }
+
+        #btn1
+        {
+            background-image: url(logolupa.png);
+            background-size: 50%;
+            background-position: center;
+            background-repeat: no-repeat;
+            padding: 10px;
+        }
+
+        #btn2
+        {
+            background-image: url(logodeposito.png);
+            background-size: 50%;
+            background-position: center;
+            background-repeat: no-repeat;
+            padding: 10px;
+        }
+
+        #btn3
+        {
+            background-image: url(logoretiro.jpg);
+            background-size: 50%;
+            background-position: center;
+            background-repeat: no-repeat;
+            padding: 10px;
+        }
+
+        #btn4
+        {
+            background-image: url(logodonar.png);
+            background-size: 50%;
+            background-position: center;
+            background-repeat: no-repeat;
+            padding: 10px;
+        }
+
+        #btn5
+        {
+            background-image: url(logocancelar.png);
+            background-size: 50%;
+            background-position: center;
+            background-repeat: no-repeat;
+            padding: 10px;
+        }
+
+        .total
+        {
+            display: flex;
+            border: 2px solid black;
+            height: 5dvw;
+            width: 30%;
+            margin-left: auto;
+            font-size: x-large;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        .botonera
+        {
+            display: flex;
+            align-items: center;
+        }
+        
+    </style>
+</head>
+<body>
+    <!-- Imagen en la esquina superior izquierda -->
+     <img src="logounikino.png" class="logoiz" alt="">
+
+    <!-- Titulo principal -->
+     <div class="cabecera">
+        <div>
+            <h1 class="titulo">Mi tiendita</h1>
+            <h2 class="subtitulo">Llevele Llevele</h2>
+        </div>
+     </div>
+
+    <!-- Imagen en la esquina superior derecha -->
+     <img src="adobeillustratorlogo.jpg" class="logode" alt="">
+    <!-- Tabla para mostrar detalles del carrito -->
+<div class="detalles">
+
+    <table border="0", id="tabla1">
+        <tr>
+            <th>Cantidad</th>
+            <th>Producto</th>
+            <th>Precio</th>
+            <th>Total</th>
+        </tr>
+        <tbody id="carrito">
+
+            
+
+        </tbody>
+    </table>
+
+</div>
+
+<!-- En esta area el usuario introduce los codigos o precios de los productos -->
+<input type="text" id="inputCodigo" class="codigo" placeholder="Codigo o precio" value="" autofocus>
+
+<!-- Botones -->
+<div class="botonera">
+    <input type="button" id="btn1" class="botones" title="boton1">
+    <input type="button" id="btn2" class="botones" title="boton2">
+    <input type="button" id="btn3" class="botones" title="boton3">
+    <input type="button" id="btn4" class="botones" title="boton4">
+    <input type="button" id="btn5" class="botones" title="boton5">
+
+    <div class="total">
+        <h1 id="monto"> $ 0.00 </h1>
+    </div>
+
+</div>
+
+</body>
+</html>
