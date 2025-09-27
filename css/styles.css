@@ -1,0 +1,146 @@
+
+th,h1,h2,tbody,td,tr
+{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.detalles
+{
+    font-size: x-large; /* Aumenta el tamaño del texto dentro de esta sección */
+    height: 60vh; /* Define la altura en 60% de la altura de la ventana */
+    max-height: 60vh; /* Evita que la altura supere el 60% del alto de la ventana */
+    overflow-y: auto; /* Activa el scroll vertical cuando el contenido exceda la altura */
+    border: 1px solid orange; /* Agrega un borde naranja de 1 píxel */
+}
+
+#tabla1
+{
+    max-height: 50%; /* Limita la altura máxima de la tabla al 50% del contenedor */
+    width: 100%; /* Hace que la tabla ocupe todo el ancho disponible */
+    font-size: larger; /* Aumenta el tamaño del texto dentro de la tabla */
+}
+
+#carrito
+{
+    max-height: 10%; /* Restringe la altura máxima del cuerpo de la tabla al 10% del contenedor */
+    width: 100%; /* Hace que el carrito use todo el ancho de la tabla */
+    font-size: larger; /* Aumenta el tamaño del texto en el carrito */
+}
+
+.logoiz
+{
+    width: 100%; /* Ajusta la imagen al 100% del ancho disponible de su contenedor */
+    max-width: 60px; /* Evita que la imagen supere los 60 píxeles de ancho */
+    height: auto; /* Mantiene la proporción de la imagen al ajustar su tamaño */
+    margin-right: 20px; /* Agrega espacio a la derecha de la imagen */
+    position: absolute; /* Posiciona la imagen de forma absoluta respecto al documento */
+}
+
+.logode
+{
+    width: 100%; /* Ajusta la imagen al 100% del ancho disponible de su contenedor */
+    max-width: 60px; /* Evita que la imagen supere los 60 píxeles de ancho */
+    height: auto; /* Mantiene la proporción de la imagen */
+    position: absolute; /* La posiciona de manera absoluta dentro de la página */
+    top: 0;
+    right: 0;
+}
+
+.cabecera
+{
+    text-align: center; /* Centra horizontalmente el texto dentro del contenedor */
+    align-items: center; /* Centra verticalmente los elementos dentro del flex */
+    display: flex; /* Convierte el contenedor en un contenedor flex */
+    justify-content: space-around; /* Distribuye los elementos con espacio uniforme alrededor */
+}
+
+.titulo
+{
+    margin: 5px; /* Agrega un pequeño margen alrededor del título */
+}
+
+.subtitulo
+{
+    margin:0; /* Elimina los márgenes del subtítulo */
+}
+
+.codigo
+{
+    font-size: x-large; /* Agranda el tamaño de la fuente del campo de entrada */
+    width: calc(100% - 8px); /* Ajusta el ancho al 100% menos 8 píxeles (considerando bordes/márgenes) */
+}
+
+.botones
+{
+    height: 15vh; /* Define la altura de los botones en 15% de la altura de la ventana */
+    width: 20dvh; /* Define el ancho de los botones en 20 unidades dinámicas de viewport height */
+    background-size: cover; /* Hace que la imagen de fondo cubra todo el botón */
+    background-repeat: no-repeat; /* Evita que la imagen de fondo se repita */
+    background-position: center; /* Centra la imagen de fondo dentro del botón */
+    cursor: pointer; /* Cambia el cursor a "mano" al pasar sobre el botón */
+}
+
+#btn1
+{
+    background-image: url(../img/logolupa.png); /* logolupa Establece la imagen de fondo del botón 1 */
+    background-size: 50%; /* Escala la imagen al 50% del tamaño del botón */
+    background-position: center; /* Centra la imagen dentro del botón */
+    background-repeat: no-repeat; /* Evita que la imagen se repita */
+    padding: 10px; /* Agrega espacio interno entre el borde y el contenido */
+}
+
+#btn2
+{
+    background-image: url(../img/logodeposito.png); /* Establece la imagen de fondo del botón 2 */
+    background-size: 50%; /* Escala la imagen al 50% */
+    background-position: center; /* Centra la imagen */
+    background-repeat: no-repeat; /* Evita la repetición de la imagen */
+    padding: 10px; /* Espacio interno */
+}
+
+#btn3
+{
+    background-image: url(../img/logoretiro.jpg); /* Imagen de fondo para el botón 3 */
+    background-size: 50%; /* Escala de la imagen */
+    background-position: center; /* Centrado de la imagen */
+    background-repeat: no-repeat; /* Sin repetición */
+    padding: 10px; /* Espaciado interno */
+}
+
+#btn4
+{
+    background-image: url(../img/logodonar.png); /* Imagen de fondo para el botón 4 */
+    background-size: 50%; /* Escala de la imagen */
+    background-position: center; /* Centrado */
+    background-repeat: no-repeat; /* Sin repetición */
+    padding: 10px; /* Espaciado interno */
+}
+
+#btn5
+{
+    background-image: url(../img/logocancelar.png); /* Imagen de fondo para el botón 5 */
+    background-size: 50%; /* Escala */
+    background-position: center; /* Centrado */
+    background-repeat: no-repeat; /* Sin repetición */
+    padding: 10px; /* Espaciado interno */
+}
+
+.total
+{
+    display: flex; /* Convierte el contenedor en flexbox */
+    border: 2px solid black; /* Define un borde negro de 2 píxeles */
+    height: 5dvw; /* Define la altura en 5 unidades dinámicas del ancho de la ventana */
+    width: 30%; /* Ocupa el 30% del ancho del contenedor padre */
+    margin-left: auto; /* Mueve el bloque hacia la derecha del contenedor */
+    font-size: x-large; /* Agranda el texto */
+    align-items: center; /* Centra verticalmente el contenido */
+    justify-content: center; /* Centra horizontalmente el contenido */
+    font-weight: bold; /* Pone el texto en negritas */
+}
+
+.botonera
+{
+    display: flex; /* Coloca los botones en un layout flexible en línea */
+    align-items: center; /* Centra verticalmente los botones */
+}
+        
